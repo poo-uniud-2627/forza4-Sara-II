@@ -372,4 +372,5 @@ class Forza4Test {
         assertTrue(a.isFinita());
         assertTrue(b.isFinita());
     }
+    
 }
